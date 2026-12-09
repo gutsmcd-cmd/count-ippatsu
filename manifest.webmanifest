@@ -1,0 +1,39 @@
+{
+ "name": "Count Once",
+ "short_name": "Count Once",
+ "description": "Tally counters with big buttons — free, no ads, no login, offline.",
+ "start_url": "/count-once/",
+ "display": "standalone",
+ "background_color": "#F7F4FE",
+ "theme_color": "#7C3AED",
+ "lang": "en",
+ "scope": "/count-once/",
+ "id": "/count-once/",
+ "orientation": "portrait",
+ "icons": [
+  {
+   "src": "/count-once/icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/count-once/icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "/count-once/icons/icon-maskable-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "maskable"
+  },
+  {
+   "src": "/count-once/icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
